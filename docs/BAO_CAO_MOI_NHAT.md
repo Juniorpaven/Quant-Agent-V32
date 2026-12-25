@@ -1,4 +1,4 @@
-# Báo cáo Quant V34 – dữ liệu phiên 2026-12-24
+# Báo cáo Quant V34 – dữ liệu phiên 2026-12-25
 
 Xem trực tuyến: https://github.com/Juniorpaven/Quant-Agent-V32/blob/main/docs/BAO_CAO_MOI_NHAT.md | Cách đọc báo cáo: https://github.com/Juniorpaven/Quant-Agent-V32/blob/main/docs/CACH_DOC_BAO_CAO.md
 
@@ -6,7 +6,7 @@ Xem trực tuyến: https://github.com/Juniorpaven/Quant-Agent-V32/blob/main/doc
 
 - **Việc cần làm hôm nay:** **Tạm dừng mua thêm E1VFVN30** (giữ tiền mặt, không bán phần đã có).
 - **Thay đổi so với lần trước:** không có.
-- **Cần chú ý:** 4 mã chậm công bố BCTC (mục 4); độ rộng thị trường yếu (12.5% mã trên MA200); biến động bình thường.
+- **Cần chú ý:** 4 mã chậm công bố BCTC (mục 4); độ rộng thị trường yếu (13.4% mã trên MA200); biến động bình thường.
 - Danh sách mã chất lượng (mục 3) chỉ để tham khảo, không phải khuyến nghị mua.
 
 ## 0. Thay đổi so với báo cáo trước
@@ -15,19 +15,19 @@ Không có thay đổi: tín hiệu MA200, danh sách đạt lọc và tình tr�
 
 ## 1. Tầng 3: luật thị trường
 
-- VN-Index **1571.11**, MA200 **1766.72** (-11.07%), đã dưới MA200 65 phiên liên tiếp.
+- VN-Index **1573.14**, MA200 **1765.95** (-10.92%), đã dưới MA200 66 phiên liên tiếp.
 - **Hướng dẫn: VN-Index dưới MA200: tạm dừng mua thêm lõi (giữ tiền mặt), không bán. Mua lại khi VN-Index vượt MA200.**
 
 Chỉ báo tham khảo (backtest cho thấy không cải thiện lợi suất so với luật MA200, không dùng để ra quyết định):
 
 | Chỉ báo | Giá trị | Cách hiểu |
 | --- | ---: | --- |
-| Độ rộng: % mã trên MA200 (112 mã thanh khoản) | 12.5% | yếu |
+| Độ rộng: % mã trên MA200 (112 mã thanh khoản) | 13.4% | yếu |
 | Độ rộng: % mã trên MA50 | 12.5% | yếu |
-| Biến động 20 phiên (năm hóa) | 15.4% (gấp 0.88 lần trung vị 1 năm) | bình thường |
-| Cách đỉnh 52 tuần | -18.5% | giảm sâu |
-| Giá trị giao dịch thị trường (20 phiên) | gấp 0.88 lần trung vị 1 năm | bình thường |
-| Mức kéo xa MA200 | -11.1% | không kéo xa |
+| Biến động 20 phiên (năm hóa) | 14.2% (gấp 0.81 lần trung vị 1 năm) | bình thường |
+| Cách đỉnh 52 tuần | -18.4% | giảm sâu |
+| Giá trị giao dịch thị trường (20 phiên) | gấp 0.89 lần trung vị 1 năm | bình thường |
+| Mức kéo xa MA200 | -10.9% | không kéo xa |
 | Mã đang chạy nóng (tăng ≥30% trong 3 tháng hoặc ≥100% trong 12 tháng) | 1.8% (2 mã) | ít |
 | Phân kỳ độ rộng (chỉ số gần đỉnh 52 tuần nhưng dưới 40% mã trên MA50) | Không | chưa |
 | **Thị trường hưng phấn** (giao dịch ≥1,5 lần và cao hơn MA200 ≥10%) | Không | chưa |
@@ -46,24 +46,24 @@ Có **18/112** mã thanh khoản qua các phép thử tự động (dòng tiền
 
 | Mã | Ngành | Điểm | ROE TB (%) | Cổ tức tiền (năm/5) | Tăng 3 tháng | Tăng 12 tháng | Đà tăng | Phép thử đạt/đánh giá được |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
-| NT2 | Điện, nước & xăng dầu khí đốt | 0.84 | 14.4 | 5 | +7.9% | -7.1% | bình thường | 9/9 |
-| MBB | Ngân hàng | 0.76 | 20.7 | 4 | -13.6% | -13.0% | bình thường | 6/6 |
-| CTG | Ngân hàng | 0.7 | 21.6 | 2 | -7.8% | -18.1% | bình thường | 6/6 |
-| SHB | Ngân hàng | 0.61 | 18.2 | 2 | -11.2% | -35.3% | bình thường | 6/6 |
-| TCB | Ngân hàng | 0.57 | 15.0 | 3 | -15.4% | -14.5% | bình thường | 6/6 |
-| ACB | Ngân hàng | 0.57 | 16.9 | 4 | -14.3% | -10.9% | bình thường | 6/6 |
-| BID | Ngân hàng | 0.54 | 18.1 | 2 | -24.0% | -22.0% | bình thường | 6/6 |
-| BVH | Bảo hiểm | 0.53 | 9.6 | 5 | -28.3% | -8.7% | bình thường | 8/8 |
-| VNM ⚠ | Thực phẩm và đồ uống | 0.52 | 26.2 | 5 | -3.1% | -6.5% | bình thường | 8/9 |
-| GAS | Điện, nước & xăng dầu khí đốt | 0.52 | 19.0 | 5 | -15.5% | +9.3% | bình thường | 9/9 |
-| CTR | Xây dựng và Vật liệu | 0.47 | 29.0 | 5 | -25.7% | -26.5% | bình thường | 9/9 |
-| ANV | Thực phẩm và đồ uống | 0.45 | 11.8 | 5 | +8.7% | -36.0% | bình thường | 9/9 |
+| NT2 | Điện, nước & xăng dầu khí đốt | 0.84 | 14.4 | 5 | +14.1% | -2.1% | bình thường | 9/9 |
+| MBB | Ngân hàng | 0.74 | 20.7 | 4 | -12.9% | -14.7% | bình thường | 6/6 |
+| CTG | Ngân hàng | 0.72 | 21.6 | 2 | -4.9% | -18.0% | bình thường | 6/6 |
+| SHB | Ngân hàng | 0.61 | 18.2 | 2 | -11.3% | -36.5% | bình thường | 6/6 |
+| ACB | Ngân hàng | 0.59 | 16.9 | 4 | -12.1% | -11.4% | bình thường | 6/6 |
+| VNM ⚠ | Thực phẩm và đồ uống | 0.56 | 26.2 | 5 | -5.2% | -6.5% | bình thường | 8/9 |
+| BID | Ngân hàng | 0.54 | 18.1 | 2 | -24.1% | -23.6% | bình thường | 6/6 |
+| TCB | Ngân hàng | 0.54 | 15.0 | 3 | -16.4% | -20.4% | bình thường | 6/6 |
+| GAS | Điện, nước & xăng dầu khí đốt | 0.52 | 19.0 | 5 | -19.4% | +6.1% | bình thường | 9/9 |
+| BVH | Bảo hiểm | 0.51 | 9.6 | 5 | -31.8% | -10.3% | bình thường | 8/8 |
+| REE | Điện, nước & xăng dầu khí đốt | 0.47 | 10.3 | 5 | -5.7% | -18.8% | bình thường | 9/9 |
+| CTR | Xây dựng và Vật liệu | 0.47 | 29.0 | 5 | -23.8% | -26.6% | bình thường | 9/9 |
 
 ## 4. Dữ liệu: BCTC mới và mã chậm công bố
 
 - BCTC mới công bố trong 7 ngày: không có.
 - Mã chậm công bố (quá hạn quý +45 ngày hoặc năm +90 ngày, đang niêm yết): BNA (kỳ cuối Q2/2026, cần Q3/2026), CAP (kỳ cuối Q2/2026, cần Q3/2026), ECI (kỳ cuối Q3/2025, cần Q3/2026), FID (kỳ cuối Q2/2026, cần Q3/2026). Chậm nộp BCTC là một dấu hiệu cảnh báo.
-- Dữ liệu BCTC cập nhật lần cuối: 2026-12-23T09:30:48.541846+00:00.
+- Dữ liệu BCTC cập nhật lần cuối: 2026-12-25T09:52:01.028189+00:00.
 - Giá: 166 mã tải mới từ Entrade, 0 mã dùng dữ liệu đã lưu; theo dõi 164 mã đang niêm yết.
 
 ## 5. Lời bình
